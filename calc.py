@@ -1,4 +1,6 @@
 def addition(a,b):
-s = a + b 
+   s = a + b 
 return s
-def soustraction(a, b):  return a - b 
+def soustraction(c, d):  
+    sous= c-d
+return sous
